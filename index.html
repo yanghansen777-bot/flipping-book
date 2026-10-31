@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7ead5" />
+  <title>Johnny Builds to Mars — Parker & Pine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" aria-label="Johnny Builds to Mars interactive pop-up book">
+    <header class="topbar">
+      <a class="brand" href="#cover" aria-label="Parker and Pine home"><span class="brand-mark">✦</span> PARKER <i>&</i> PINE</a>
+      <div class="book-status"><span class="status-dot"></span><span id="statusText">A little book about big ideas</span></div>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true"><span>♪</span> sound on</button>
+    </header>
+
+    <section class="book-shell" aria-live="polite">
+      <div class="book-shadow"></div>
+      <div class="book" id="book">
+        <button class="edge edge-left" id="prevEdge" aria-label="Previous page"></button>
+        <div class="page page-under"></div>
+        <article class="page page-current" id="pageCurrent"></article>
+        <div class="page page-turning" id="pageTurning" aria-hidden="true"></div>
+        <button class="edge edge-right" id="nextEdge" aria-label="Next page"></button>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <button class="arrow" id="prevButton" type="button" aria-label="Previous page">←</button>
+      <div class="progress"><span id="pageNumber">cover</span><span class="progress-line"><i id="progressBar"></i></span><span>5 pages</span></div>
+      <button class="arrow" id="nextButton" type="button" aria-label="Next page">→</button>
+    </footer>
+    <p class="hint" id="hint">tap the right edge or use the arrow to begin</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
